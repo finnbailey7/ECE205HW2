@@ -1,0 +1,2 @@
+Standard Deviation: 10.2255
+Mean: 81.8
